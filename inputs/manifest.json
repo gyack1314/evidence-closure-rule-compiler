@@ -1,0 +1,8 @@
+{
+  "files": {
+    "changes.json": "2cd9abf5ab5bad56c59c7b4b61f1210b43c2f5ff868be83748fb7282006fd03f",
+    "rules/non-stratified.proof": "e9a609dd2b05ef271b91e50fb30313d6d03f71609934fe9d6c9f885d7dcd50ae",
+    "rules/reference.proof": "db6051d1eb23d46c244cc5e3975fe8a111c2e6864aa4b20268ea7e11fcb5d9f4",
+    "sources.json": "1382f14665cd66a4fb6042a0e23af4d918fffb8864694a7fe8cc632f4bc6e861"
+  }
+}

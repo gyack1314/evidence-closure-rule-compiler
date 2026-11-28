@@ -1,0 +1,2 @@
+a(x) :- base(x), not b(x).
+b(x) :- base(x), not a(x).

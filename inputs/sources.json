@@ -1,0 +1,18 @@
+{
+  "lakes": [
+    "north",
+    "south"
+  ],
+  "initial_scope": {
+    "audit": []
+  },
+  "subscribers": {
+    "summary": [
+      "north",
+      "south"
+    ],
+    "board": [
+      "north"
+    ]
+  }
+}

@@ -1,0 +1,8 @@
+input link(a: Batch, b: Batch) from labs
+input accepted(b: Batch) from audit
+input rejected(b: Batch) from audit complete by pool
+input belongs(b: Batch, pool: Pool) from labs
+reachable(a,b) :- link(a,b).
+reachable(a,c) :- link(a,b), reachable(b,c).
+can_quote(a) :- belongs(a,p), reachable(a,b), accepted(b), not rejected(a) using complete audit.p.
+publish can_quote to summary
